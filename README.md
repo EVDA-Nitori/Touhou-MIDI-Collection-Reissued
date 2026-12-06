@@ -86,6 +86,7 @@ Policies on commercial and non-commercial use, modification, and redistribution 
 - [Original project on GameBanana](https://gamebanana.com/projects/35179)
 - [ZUN's Strange Works original page](https://www16.big.or.jp/~zun/html/music_old.html)
 - [Spreadsheet of the hardware and software instruments used in Touhou Project music](https://docs.google.com/spreadsheets/u/0/d/1S6LNDa2HR0OioQpbNQ6yR28Nl-d9WbSNaWq7mSRI_1g/htmlview#gid=829106666)
+- [미딕스(midiex), South Korean MIDI Community](https://midiex.net/bbs/board.php?bo_table=midi&sfl=wr_subject%7C%7Cwr_content&stx=%EB%8F%99%EB%B0%A9&sop=and&page=2)
 
 ## Contributors
 

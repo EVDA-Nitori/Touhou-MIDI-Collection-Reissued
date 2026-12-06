@@ -46,7 +46,7 @@ A few folders contain files that do not carry a track number, such as songs that
 ### Option 1: Download as a ZIP file
 
 1. Open the repository page on GitHub.
-2. Click the green **Code** button.
+2. Click the **Code** button.
 3. Click **Download ZIP**.
 4. Extract the downloaded ZIP file.
 

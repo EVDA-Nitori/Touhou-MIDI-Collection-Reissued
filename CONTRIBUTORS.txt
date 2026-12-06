@@ -7,6 +7,7 @@ Ezequiel-TM / Maintainer of the GameBanana MIDI Collection
 
 .Sniper.
 153
+298
 4._22_.i
 74644323
 A Buffalo Herd
@@ -192,7 +193,7 @@ Steroxia
 Stixel
 SuperTengu
 Susumu Takajima
-sweetmusic
+Sweet Medicine
 takashi
 taKu
 Talandor

@@ -29,7 +29,7 @@ Files are named according to the following format:
 | `BB` | Song title (English) |
 | `CC` | MIDI creator |
 | `DD` | MIDI standard (GM, GS, XG, GM2, etc.) |
-| `EE` | Reference sound module (88Pro, 8850, SD90, 2000EX, etc.) |
+| `EE` | Reference sound module (88Pro, 8850, SD90, MU2000EX, etc.) |
 
 The MIDI standard and the reference sound module are omitted when they are uncertain.
 

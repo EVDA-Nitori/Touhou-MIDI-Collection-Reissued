@@ -13,7 +13,7 @@ It is also an unofficial follow-up of [AyHa1810's repository](https://github.com
 | `2 - Spin-offs` | Touhou Project Spin-off shooting games |
 | `3 - Fighting Games` | Touhou Project fighting games |
 | `4 - Music CDs` | Music albums released by ZUN and the bonus CDs included in official books |
-| `5 - Other-Misc` | Original songs from ZUN's Strange Works, songs submitted to other events and compilations |
+| `5 - Other-Misc` | Original songs from ZUN's Strange Works and songs submitted to other events |
 | `6 - Arranges` | Famous arrangements and Touhou-style original songs |
 | `7 - Fan and Related Games` | Various fan games and Seihou Project games that ZUN participated |
 

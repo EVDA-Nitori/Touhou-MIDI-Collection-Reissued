@@ -14,7 +14,7 @@ It is also an unofficial follow-up of [AyHa1810's repository](https://github.com
 | `3 - Fighting Games` | Twilight Frontier fighting games |
 | `4 - Music CDs` | Music albums released by ZUN and the bonus CDs included in official books |
 | `5 - Other-Misc` | ZUN's original compositions not included in any game |
-| `6 - Arranges` | Famous arrangements and Touhou-style original songs |
+| `6 - Arranges` | Famous arrangements and Touhou-style original tracks |
 | `7 - Fan and Related Games` | Doujin games that ZUN participated and various fan games (Len'en, Kaisendou...) |
 
 ## File Naming
@@ -26,7 +26,7 @@ Files are named according to the following format:
 | Field | Meaning |
 | --- | --- |
 | `AA` | Track number |
-| `BB` | Song title (English) |
+| `BB` | Track title (English) |
 | `CC` | MIDI creator |
 | `DD` | MIDI standard (GM, GS, XG, GM2, etc.) |
 | `EE` | Reference sound module (88Pro, 8850, SD90, MU2000EX, etc.) |
@@ -39,7 +39,7 @@ Examples:
 - `13. Sleeping Terror ~ Sleeping Terror (icebhm23230 - XG).mid`: creator `icebhm23230`, standard `XG` (module not stated)
 - `26. Diao Ye Zong (covel123).mid`: creator `covel123` (standard and module not stated)
 
-A few folders contain files that do not carry a track number, such as songs that do not belong to a specific work. Files whose creator could not be identified are labeled `Unknown`.
+A few folders contain files that do not carry a track number, such as tracks that do not belong to a specific work. Files whose creator could not be identified are labeled `Unknown`.
 
 ## How to Download
 

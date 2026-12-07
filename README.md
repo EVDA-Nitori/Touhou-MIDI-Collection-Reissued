@@ -15,7 +15,7 @@ It is also an unofficial follow-up of [AyHa1810's repository](https://github.com
 | `4 - Music CDs` | Music albums released by ZUN and the bonus CDs included in official books |
 | `5 - Other-Misc` | ZUN's original compositions not included in any game |
 | `6 - Arranges` | Famous arrangements and Touhou-style original songs |
-| `7 - Fan and Related Games` | Various fan games and doujin games that ZUN participated |
+| `7 - Fan and Related Games` | Doujin games that ZUN participated and various fan games (Len'en, Kaisendou...) |
 
 ## File Naming
 

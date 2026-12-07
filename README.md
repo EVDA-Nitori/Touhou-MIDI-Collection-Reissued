@@ -9,13 +9,13 @@ It is also an unofficial follow-up of [AyHa1810's repository](https://github.com
 
 | Folder | Contents |
 | --- | --- |
-| `1 - Shooter Games` | Touhou Project Main-series shooting games |
-| `2 - Spin-offs` | Touhou Project Spin-off shooting games |
-| `3 - Fighting Games` | Touhou Project fighting games |
+| `1 - Shooter Games` | Main-series shooting games |
+| `2 - Spin-offs` | Spin-off shooting games |
+| `3 - Fighting Games` | Twilight Frontier fighting games |
 | `4 - Music CDs` | Music albums released by ZUN and the bonus CDs included in official books |
-| `5 - Other-Misc` | Original songs from ZUN's Strange Works and songs submitted to other events |
+| `5 - Other-Misc` | ZUN's original compositions not included in any game |
 | `6 - Arranges` | Famous arrangements and Touhou-style original songs |
-| `7 - Fan and Related Games` | Various fan games and Seihou Project games that ZUN participated |
+| `7 - Fan and Related Games` | Various fan games and doujin games that ZUN participated |
 
 ## File Naming
 
@@ -36,19 +36,18 @@ The MIDI standard and the reference sound module are omitted when they are uncer
 Examples:
 
 - `13. Entrusting this World to Idols ~ Idolatrize World (KR.Palto47 - GS 88Pro).mid`: creator `KR.Palto47`, standard `GS`, module `88Pro`
-- `13. Sleeping Terror ~ Sleeping Terror (icebhm23230 - XG)`: creator `icebhm23230`, standard `XG` (module not stated)
+- `13. Sleeping Terror ~ Sleeping Terror (icebhm23230 - XG).mid`: creator `icebhm23230`, standard `XG` (module not stated)
 - `26. Diao Ye Zong (covel123).mid`: creator `covel123` (standard and module not stated)
 
 A few folders contain files that do not carry a track number, such as songs that do not belong to a specific work. Files whose creator could not be identified are labeled `Unknown`.
 
 ## How to Download
 
-### Option 1: Download as a ZIP file
+### Option 1: Download from Releases
 
-1. Open the repository page on GitHub.
-2. Click the **Code** button.
-3. Click **Download ZIP**.
-4. Extract the downloaded ZIP file.
+1. In the right sidebar, find the **Releases** section and click the latest release.
+2. Download **Source code (zip)**.
+3. Extract the downloaded ZIP file.
 
 On Windows, extract to a short path such as `D:\MIDI\`. Some file names are long, and deeply nested paths can exceed the Windows path length limit.
 

@@ -43,33 +43,11 @@ A few folders contain files that do not carry a track number, such as tracks tha
 
 ## How to Download
 
-### Option 1: Download from Releases
-
 1. In the right sidebar, find the **Releases** section and click the latest release.
 2. Download **Source code (zip)**.
 3. Extract the downloaded ZIP file.
 
 On Windows, extract to a short path such as `D:\MIDI\`. Some file names are long, and deeply nested paths can exceed the Windows path length limit.
-
-### Option 2: Clone with Git
-
-Install [Git](https://git-scm.com/downloads), then run:
-
-```bash
-git clone https://github.com/<username>/Touhou-MIDI-Collection-Reissued.git
-```
-
-Replace `<username>` with the account name that hosts the repository. To get later updates, run the following inside the cloned folder:
-
-```bash
-git pull
-```
-
-On Windows, enable long paths before cloning to avoid path length errors:
-
-```bash
-git config --global core.longpaths true
-```
 
 ### Notes
 

@@ -1,9 +1,9 @@
 <Contributors>
 
 ZUN (上海アリス幻樂団) / Creator of Touhou Project
+Ezequiel-TM / Maintainer of the GameBanana MIDI Collection
 AyHa1810 / Maintainer of the original repo
 EVDA / Maintainer of the reissued repo
-Ezequiel-TM / Maintainer of the GameBanana MIDI Collection
 
 .Sniper.
 153
@@ -69,7 +69,7 @@ Fellism
 FlyingYoshi
 Fraston
 Fujirobert
-Gondayu
+Gondayu (https://www.nicovideo.jp/user/1571412)
 Grobique
 hailstone
 halt
@@ -80,7 +80,7 @@ Hiyashinsu
 Ice Second
 icebhm23230 (https://www.youtube.com/@icebhm23230)
 Ido
-idzuna
+idzuna (https://www.iridoatelier.net/wiki/music)
 Infernis
 IRENSIA
 Jace
@@ -113,11 +113,11 @@ komugi
 koncha9137
 Kosato (http://yoimutu.web.fc2.com/music.html)
 KR.Palto47 (https://www.youtube.com/@KRPalto47)
-kshLemon
+kshLemon (www.youtube.com/@kshLemon)
 Kujiratir
 Kyoki the Youkai
 Lacren Monoto
-LeastLPZ
+LeastLPZ (https://www.youtube.com/@least_lpz)
 Libyartmin
 liisnoob
 LimpidFlares
@@ -133,7 +133,7 @@ Merrypasta
 MKWii_Luigi
 MokouFujiwara
 Monmari
-Muisulf
+Muisulf (www.youtube.com/@Muisulf_3)
 My Man
 my-erha
 MyNameIsNotClyde
@@ -149,7 +149,7 @@ Octavio Furtado
 okaaa
 ONP
 Oondivinezin
-Pache_Neet
+Pache_Neet (https://x.com/Pache_Neet)
 Pasu44
 pelupopo
 PerlDrop
@@ -170,7 +170,7 @@ Rostuhan
 Rowster
 Ruukasu2005
 Ryan
-ryoya1295
+ryoya1295 (https://ryoya1295.web.fc2.com/midi.html?ref=trap.jp)
 Ryuuou
 s__msgs
 sagittarius shikoku
@@ -180,7 +180,7 @@ Sankalchi
 Schnooze8792
 ShanghaiDoll
 Shiden
-ShinkoNetCavy (https://x.com/ShinkoNetCavy)
+ShinkoNetCavy (https://netcavy.net/archive/midi/)
 Shirai Yuki
 Shiraiwa-san
 shiratoriha

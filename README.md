@@ -21,7 +21,7 @@ It is also an unofficial follow-up of [AyHa1810's repository](https://github.com
 
 Files are named according to the following format:
 
-**AA. BB (CC - DD EE)**
+**AA. BB (CC - DD EE FF)**
 
 | Field | Meaning |
 | --- | --- |
@@ -30,6 +30,7 @@ Files are named according to the following format:
 | `CC` | MIDI creator |
 | `DD` | MIDI standard (GM, GS, XG, GM2, etc.) |
 | `EE` | Reference sound module (88Pro, 8850, SD90, MU2000EX, etc.) |
+| `FF` | Version |
 
 The MIDI standard and the reference sound module are omitted when they are uncertain.
 
